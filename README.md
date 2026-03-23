@@ -1,6 +1,6 @@
 # TextAlter
 
-Developed by Happy Kumar
+Developed by Arjun Malik
 
 Text Alter is a utility tool built using ReactJS that provides various text manipulation features, including word counting, character counting, line counting, reading time calculation, and text transformation options such as converting to uppercase or lowercase, toggling case, alternating case, capitalizing text, removing extra spaces or lines, copying text, and clearing text.
 
@@ -25,7 +25,7 @@ Before you begin, ensure you have the following installed:
 ## Installation
 1. Clone this repository to your local machine:
     ```
-    git clone https://github.com/ImHappyKumar/text-alter.git
+    git clone https://github.com/ArjunMalikOfficial/text-alter.git
     ```
 2. Navigate to the project directory:
     ```
